@@ -1,0 +1,19 @@
+﻿# Dependency
+node_modules/
+
+# Database
+db/*.db
+db.sqlite
+db.app.db
+
+# Environment
+.env
+.env.test
+.env.*
+
+# Build
+build/
+dist
+*.d.ts
+*.js
+*.map
